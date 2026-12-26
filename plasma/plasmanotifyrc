@@ -1,0 +1,17 @@
+[Applications][docker-desktop]
+Seen=true
+
+[Applications][heroic]
+Seen=true
+
+[Applications][org.gnome.Nautilus]
+Seen=true
+
+[Applications][org.gnome.Software]
+Seen=true
+
+[Applications][org.waywallen.waywallen]
+Seen=true
+
+[Notifications]
+PopupPosition=TopLeft

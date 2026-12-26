@@ -1,0 +1,27 @@
+
+[Data]
+DataCount=1
+
+[Data_1]
+Comment=Selector de fondos locales + Wallpaper Engine con Rofi
+DataCount=1
+Enabled=true
+Name=Selector de fondos (Rofi + Waywallen)
+SystemGroup=0
+Type=COMMAND_URL_SHORTCUT
+Uuid=6f273840-5150-4709-bd0e-ff8a48ed9d14
+
+[Data_1Actions]
+ActionsCount=1
+
+[Data_1Actions0]
+CommandURL=bash -lc '$HOME/.local/bin/select_wallpaper.sh'
+Type=COMMAND_URL
+
+[Data_1Triggers]
+TriggersCount=1
+
+[Data_1Triggers0]
+Key=Ctrl+Meta
+Type=SHORTCUT
+Uuid=6f273840-5150-4709-bd0e-ff8a48ed9d14

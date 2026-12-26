@@ -1,0 +1,11 @@
+[Common]
+FloatingTitlebar=true
+ShadowStrength=51
+
+[Style]
+DolphinSidebarOpacity=100
+DolphinViewOpacity=100
+MenuBarOpacity=100
+MenuOpacity=100
+TabBarOpacity=100
+ToolBarOpacity=100

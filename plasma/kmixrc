@@ -1,0 +1,19 @@
+[Configurar]
+Height 1200=1155
+Width 1920=1870
+
+[DialogSelectMaster]
+Height 1200=1155
+Width 1920=1870
+
+[Global]
+Soundmenu.Mixers=PulseAudio::Playback_Devices:1,alsa_output.pci-0000_01_00.1.hdmi-stereo,PulseAudio::Capture_Devices:1
+
+[SystemTray]
+000=PulseAudio::Playback_Devices:1,1,audio-card,Dispositivos de reproducción
+001=alsa_output.pci-0000_65_00.6.analog-stereo,0,audio-card
+002=alsa_output.pci-0000_01_00.1.hdmi-stereo,1,audio-card
+003=PulseAudio::Capture_Devices:1,1,audio-card,Dispositivos de captura
+004=alsa_input.pci-0000_65_00.6.analog-stereo,0,audio-card
+005=PulseAudio::Playback_Streams:1,0,media-playback-start,Flujos de reproducción
+006=PulseAudio::Capture_Streams:1,0,media-playback-start,Flujos de captura

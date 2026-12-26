@@ -1,0 +1,8 @@
+[Desktop Entry]
+Exec=wallpaper_picker.sh
+Name=Wallpaper Picker
+Comment=Selector de fondos en panal (toggle)
+NoDisplay=true
+StartupNotify=false
+Type=Application
+X-KDE-GlobalAccel-CommandShortcut=true

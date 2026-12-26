@@ -1,0 +1,36 @@
+# Secrets and personal data (must never be committed)
+.ssh/
+.gnupg/
+.pulse-cookie
+.bash_history
+.zsh_history
+.zsh_history.*
+.zcompdump
+konsole/TempMyou.profile
+**/.env
+**/.env.*
+
+# Runtime / caches
+.cache/
+*.bak
+*.tmp
+
+# Icon caches (regenerables)
+icon-theme.cache
+gtk-update-icon-cache.icon-theme.cache
+
+# Python
+__pycache__/
+*.pyc
+
+# --- Assets pesados (fuera del repo principal; se conservan intactos en disco) ---
+themes/
+icons/
+wallpapers/
+
+# --- Configuración local/máquina específica (no publicar) ---
+hardware/kwinoutputconfig.json
+plasma/plasma-localerc
+plasma/user-dirs.dirs
+plasma/mimeapps.list
+locale/ktimezonedrc
