@@ -111,7 +111,7 @@ Requisitos generales: **KDE Plasma 6** (Wayland o X11). Wayland es el entorno de
 > No ejecutes el instalador sin revisarlo. Crea/usa backups (el instalador los crea automáticamente).
 
 ```bash
-git clone <URL_DEL_REPO> kde-plasma-dotfiles
+git clone https://github.com/Lucifer5421/kde-plasma-dotfiles.git
 cd kde-plasma-dotfiles
 ./install.sh --list
 ./install.sh --interactive      # recomendado: elegir componentes
